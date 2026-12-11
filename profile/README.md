@@ -31,9 +31,17 @@ A content management system for distributing software updates, managing versions
 🌐 [nuancecms.com](https://nuancecms.com) · 🔷 [nuance.net](https://github.com/LexianDEV/nuance.net), a .NET client for the Nuance API
 
 ### 🎬 [GoExport](https://github.com/GoExport/GoExport)
-A video exporter for Wrapper Offline that records videos with FFmpeg and open-source capture drivers.
+Exports GoAnimate and Wrapper: Offline movies to video by playing them in a Flash-enabled Chromium browser and recording them.
 
-🌐 [goexport.lexian.dev](https://goexport.lexian.dev)
+> 🚧 **GoExport 2 is coming soon** and is currently in testing. It's a full rework:
+> - **Portable** on Windows and Linux: extract it and run it, with no installer or administrator rights.
+> - Exports to **MP4, MOV or MKV**, using a command-line tool or the new desktop app.
+> - Checks its bundled Chromium, Flash and FFmpeg before each export and repairs anything missing (`doctor` command).
+> - Records with the built-in CaptureKit backend or OBS.
+> - Pauses for Cloudflare and Anubis checks, then resumes automatically.
+> - Supports `goexport://` links and JSON output for scripts.
+
+🌐 [goexport.lexian.dev](https://goexport.lexian.dev) · 🧪 [2.x branch](https://github.com/GoExport/GoExport/tree/2.x) · 📖 [Wiki](https://github.com/GoExport/GoExport/wiki)
 
 ---
 
