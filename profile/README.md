@@ -25,10 +25,10 @@ A visual scripting addon for **Godot 4**, inspired by the event sheet editors of
 
 🌐 [flowkit.lexian.dev](https://flowkit.lexian.dev) · 📖 [Wiki](https://github.com/LexianDEV/FlowKit/wiki) · 💬 [Discord](https://discord.gg/qN6eK8gApe)
 
-### 📦 [Nuance](https://github.com/LexianDEV/nuance)
-A content management system for distributing software updates, managing versions and serving application content data. Built with Laravel.
+### 📦 Nuance
+A content management system for distributing software updates, managing versions and serving application content data.
 
-🌐 [nuancecms.com](https://nuancecms.com) · 🔷 [nuance.net](https://github.com/LexianDEV/nuance.net), a .NET client for the Nuance API
+🌐 [nuancecms.com](https://nuancecms.com)
 
 ### 🎬 [GoExport](https://github.com/GoExport/GoExport)
 Exports GoAnimate and Wrapper: Offline movies to video by playing them in a Flash-enabled Chromium browser and recording them.
@@ -49,12 +49,9 @@ Exports GoAnimate and Wrapper: Offline movies to video by playing them in a Flas
 
 | Project | What it does |
 | --- | --- |
-| [laravel-plugins](https://github.com/LexianDEV/laravel-plugins) | Add extendable plugin support to Laravel projects without modifying the codebase. |
 | [blade-admin](https://github.com/LexianDEV/blade-admin) | A Blade admin panel powered by Laravel Fortify. |
 | [lexian.dev](https://github.com/LexianDEV/lexian.dev) | Our self-updating portfolio site: it pulls from GitHub every hour and can export a static site. Use it for your own portfolio! |
-| [Claudia](https://github.com/LexianDEV/Claudia) | An AI-powered Discord server administrator. |
-| [DependaPilot](https://github.com/LexianDEV/DependaPilot) | AI-assisted dependency management: find updated dependencies quickly. |
-| [general-py-template](https://github.com/LexianDEV/general-py-template) · [server-py-template](https://github.com/LexianDEV/server-py-template) · [Python-CLI-Template](https://github.com/LexianDEV/Python-CLI-Template) | Starter templates for Python apps, servers and CLIs. |
+| [general-py-template](https://github.com/LexianDEV/general-py-template) | A starter template for general Python applications. |
 | [stonecut-wood](https://github.com/LexianDEV/stonecut-wood) | A Minecraft datapack that lets you cut wood in the stonecutter. |
 
 👉 Browse [all of our repositories](https://github.com/orgs/LexianDEV/repositories).
